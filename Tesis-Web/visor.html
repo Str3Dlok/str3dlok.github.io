@@ -1,0 +1,24 @@
+---
+layout: default
+title: "Visor web de patrimonio 3D"
+description: "Visor web de CHOPT (Cultural Heritage Optimization), en desarrollo: modelos 3D de patrimonio cultural desde el navegador, sin instalar programas."
+nav: visor
+permalink: /visor/
+---
+<section>
+  <div class="wrap narrow center">
+    <div class="label mono">Visor web</div>
+    <h1 class="page-title">CH<span class="gold">OPT</span> en el navegador</h1>
+{% if site.visor_url and site.visor_url != '' %}
+    <p class="lead">El visor de CHOPT ya tiene su propia web. Es un prototipo en desarrollo, con piezas de ejemplo inventadas.</p>
+    <div class="actions">
+      <a class="btn cut" href="{{ site.visor_url }}">Abrir el visor ↗</a>
+{% else %}
+    <p class="lead">Aquí estará el acceso al visor de CHOPT, pensado para ver modelos 3D de patrimonio desde la web, sin instalar ningún programa. Está en desarrollo y todavía no se puede abrir.</p>
+    <div class="actions">
+      <a class="btn cut" href="{{ '/bitacora/' | relative_url }}">Seguir los avances →</a>
+{% endif %}
+      <a class="btn ghost cut" href="{{ '/' | relative_url }}#chopt">Qué es CHOPT</a>
+    </div>
+  </div>
+</section>

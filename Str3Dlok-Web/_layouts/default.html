@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-tema="oscuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0b0d">
+<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+{% seo %}
+<meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large, max-snippet:-1' }}">
+{% feed_meta %}
+<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<a class="saltar mono" href="#contenido">Saltar al contenido</a>
+<div class="bg-fx" aria-hidden="true"><div class="trama"></div><canvas class="fx-flow"></canvas><canvas class="fx-pix"></canvas></div>
+<nav class="red" aria-label="Mis webs"><div class="wrap">
+  <a href="{{ '/' | relative_url }}" class="aqui"><i></i>Str3Dlok</a>
+  {% for w in site.data.mundos %}<a href="{{ w[1].url }}" data-mundo="{{ w[0] }}"><i></i>{{ w[1].nombre }}</a>{% endfor %}
+</div></nav>
+
+<header id="top">
+  <div class="wrap">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="Str3Dlok, inicio"><img src="{{ '/assets/img/logo-header.webp' | relative_url }}" alt="" width="34" height="34"><span>STR<b>3</b>DLOK</span></a>
+    <nav aria-label="Principal">
+      <a href="{{ '/' | relative_url }}"{% if page.nav == 'inicio' %} class="active" aria-current="page"{% endif %}>Inicio</a>
+      <a href="{{ '/trabajos/' | relative_url }}"{% if page.nav == 'trabajos' %} class="active" aria-current="page"{% endif %}>Trabajos</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.nav == 'blog' %} class="active" aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ '/sobre-mi/' | relative_url }}"{% if page.nav == 'sobre-mi' %} class="active" aria-current="page"{% endif %}>Sobre mí</a>
+    </nav>
+    <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema"><span class="dot"></span><span class="theme-name mono">Oscuro</span></button>
+  </div>
+</header>
+
+<main id="contenido">
+{{ content }}
+</main>
+
+<div class="ai-note"><p>Esta web se ha creado con el apoyo de herramientas de inteligencia artificial, bajo la dirección y revisión del autor.</p></div>
+
+<footer id="bottom">
+  <div class="wrap pie">
+    <div class="pie-marca">
+      <a class="logo" href="{{ '/' | relative_url }}" aria-label="Str3Dlok, inicio"><img src="{{ '/assets/img/logo-header.webp' | relative_url }}" alt="" width="34" height="34"><span>STR<b>3</b>DLOK</span></a>
+      <p>Alejandro Baeza. 3D, docencia e investigación.</p>
+      {% include social.html %}
+
+    </div>
+    <nav aria-label="Esta web"><h2 class="mono">Esta web</h2>
+      <a href="{{ '/trabajos/' | relative_url }}">Trabajos</a><a href="{{ '/blog/' | relative_url }}">Blog</a><a href="{{ '/sobre-mi/' | relative_url }}">Sobre mí</a><a href="{{ '/sobre-mi/#contacto' | relative_url }}">Contacto</a><a href="{{ '/enlaces/' | relative_url }}">Todos los enlaces</a>
+    </nav>
+    <nav aria-label="Mis otras webs"><h2 class="mono">Mis otras webs</h2>
+      {% for w in site.data.mundos %}<a href="{{ w[1].url }}">{{ w[1].nombre }} ↗</a>{% endfor %}
+    </nav>
+  </div>
+  <div class="wrap copy"><span class="mono">© {{ 'now' | date: '%Y' }} Alejandro Baeza · Str3Dlok</span><span class="mono">Sin cookies ni rastreo</span></div>
+</footer>
+
+<button class="scroll-btn cut" id="scroll-btn" type="button" aria-label="Ir abajo" hidden><span>↓</span></button>
+
+<dialog class="visor" id="visor" aria-label="Visor de imágenes">
+  <button class="v-cerrar cut" type="button" aria-label="Cerrar">✕</button>
+  <button class="v-mover v-ant cut" type="button" aria-label="Imagen anterior">←</button>
+  <figure><img alt="" width="800" height="800"><figcaption><b></b><span class="mono" aria-live="polite"></span></figcaption></figure>
+  <button class="v-mover v-sig cut" type="button" aria-label="Imagen siguiente">→</button>
+</dialog>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% if page.script %}<script src="{{ page.script | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+</body>
+</html>

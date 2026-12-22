@@ -1,0 +1,5 @@
+# Cifras de Inicio (canal revisado el 22/12/2026). "auto: productos" cuenta los de la tienda.
+# Si cambian los vídeos, busca también "1.300" en index.html, tienda.html y _includes/apoyo.html.
+- { n: "+1.300", t: "Vídeos publicados en mi canal de YouTube" }
+- { n: "+20.700", t: "Suscriptores en YouTube" }
+- { auto: productos, t: "Productos 3D y plantillas en la tienda" }

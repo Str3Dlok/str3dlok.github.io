@@ -1,0 +1,19 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.title }} · {{ site.tagline }}
+
+> {{ site.description }}
+
+Idioma: español. Las compras se realizan en Gumroad: {{ site.gumroad }} · Suscripciones en Patreon: {{ site.patreon }}
+
+## Páginas
+- [Inicio]({{ '/' | absolute_url }}): qué ofrece Zona Cero.
+- [Tienda]({{ '/tienda/' | absolute_url }}): catálogo de productos.
+- [Sobre mí y contacto]({{ '/contacto/' | absolute_url }}): quién está detrás, redes y correo.
+- [Página principal del autor]({{ site.web_principal }}): trayectoria y resto de proyectos.
+
+## Productos
+{% for p in site.data.productos %}- [{{ p.nombre }}]({{ p.url }}) ({% if p.libre %}desde {% endif %}{{ p.precio }} EUR): {{ p.desc }}
+{% endfor %}

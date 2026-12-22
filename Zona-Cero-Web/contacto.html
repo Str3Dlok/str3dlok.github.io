@@ -1,0 +1,39 @@
+---
+layout: default
+title: "Sobre mí y contacto"
+description: "Zona Cero es el proyecto de Alejandro Baeza (Str3Dlok), artista técnico 3D y docente. Quién soy, redes y correo para dudas, proyectos, clases y ponencias."
+nav: contacto
+permalink: /contacto/
+redirect_from: [/sobre-mi/, /sobre-nosotros/, /presentacion-docentes-alejandro-baeza-fernandez/]
+---
+<section>
+  <div class="wrap contact center">
+    <div class="avatar"><img src="{{ '/assets/img/logo-str3dlok.webp' | relative_url }}" alt="Logo Str3Dlok" width="404" height="560" fetchpriority="high"></div>
+
+    <div class="label mono">Quién está detrás</div>
+    <h1 class="page-title">Alejandro Baeza <span class="gold">· Str3Dlok</span></h1>
+    <p class="lead">Artista técnico 3D, desarrollador de videojuegos, docente y creador de contenido.</p>
+
+    <div class="bio">
+      <p>Zona Cero es mi proyecto personal: aquí reúno mis productos 3D y, más adelante, mis cursos. Yo creo los contenidos y gestiono la web, con una idea de fondo: <span class="gold">“nunca dejamos de aprender”</span>.</p>
+      <p>Llevo más de 5 años trabajando con Blender. He hecho modelado, rigging, animación y experiencias virtuales para estudios y marcas, he dado clase en la universidad y comparto tutoriales gratis en YouTube.</p>
+    </div>
+
+    <a class="puente cut gc" href="{{ site.web_principal }}">
+      <span><b>¿Quieres saber más de mí?</b><small>Mi trayectoria y el resto de mis proyectos están en mi página principal.</small></span>
+      <span class="mono gold">str3dlok.github.io ↗</span>
+    </a>
+
+    <h2 class="hablamos" id="escribeme">¿Hablamos?</h2>
+    <p class="nota-correo">Escríbeme para proyectos, clases particulares, cursos para empresas o ponencias. Si es por una compra, incluye el recibo de Gumroad.</p>
+    <div class="correo cut gc">
+      <a href="mailto:{{ site.email }}?subject=Zona%20Cero">{{ site.email }}</a>
+      <button class="mono" id="copiar" type="button" data-correo="{{ site.email }}" aria-live="polite">Copiar</button>
+    </div>
+    {% include social.html %}
+  </div>
+</section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","url":{{ page.url | absolute_url | jsonify }},"mainEntity":{"@type":"Person","name":"Alejandro Baeza","alternateName":"Str3Dlok","url":{{ site.web_principal | jsonify }},"jobTitle":"Artista técnico 3D y docente","description":{{ page.description | jsonify }},"email":"mailto:{{ site.email }}","image":{{ '/assets/img/logo-str3dlok.webp' | absolute_url | jsonify }},"knowsAbout":["Blender","Modelado 3D","Rigging","Desarrollo de videojuegos"],"sameAs":{{ site.social.links | jsonify }}}}
+</script>

@@ -1,0 +1,79 @@
+---
+layout: default
+title: "Tienda de productos y cursos 3D"
+description: "Assets, personajes con rig, packs de mobiliario y plantillas para Blender y videojuegos. Elige tu producto 3D y cómpralo de forma segura en Gumroad."
+nav: tienda
+permalink: /tienda/
+script: /assets/js/tienda.js
+redirect_from: [/carrito/, /finalizar-compra/, /mi-cuenta/, /producto/tempalte-curriculum-vitae-psd/, /producto/male-base-mesh-ropa-rig/, /producto/female-base-mesh-ropa-rig/, /producto/pack-mesas-variadas-con-materiales-procedurales/, /producto/pack-estanterias-con-materiales-procedurales/, /producto/pack-plantas-1/, /producto/pack-de-sillas-variadas-y-materiales-procedurales/, /categoria-producto/3d/, /categoria-producto/assets/, /categoria-producto/personajes/, /categoria-producto/template/, /categoria-producto/cv/]
+---
+<section>
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">Productos y cursos</div>
+      <h1 class="page-title">Tienda</h1>
+      <p class="lead">Productos 3D para tus proyectos y, muy pronto, cursos para aprender a crearlos. Elige aquí y complétalo en Gumroad: sin registros en esta web.</p>
+      <nav class="saltos" aria-label="Secciones de la tienda"><a class="btn cut" href="#productos">Productos ↓</a><a class="btn ghost cut" href="#cursos-tienda">Cursos ↓</a></nav>
+    </div>
+    <ol class="pasos cut">
+      <li><span class="mono gold">01</span><b>Elige producto o curso</b><p>Los productos son archivos para usar en tus proyectos; los cursos, clases en vídeo. Cada ficha dice qué incluye.</p></li>
+      <li><span class="mono gold">02</span><b>Paga en Gumroad</b><p>El botón te lleva allí. Tus datos de pago nunca pasan por esta web.</p></li>
+      <li><span class="mono gold">03</span><b>Descarga y a crear</b><p>Del producto, los archivos 3D; del curso, los vídeos y su material. Sin límite de tiempo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="tight" id="productos">
+  <div class="wrap">
+    <div class="head center"><div class="label mono">Listos para descargar</div><h2>Productos</h2></div>
+
+    <div class="finder" role="search">
+      <div class="finder-bar dos">
+        <label class="search cut" for="tq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="tq" type="search" placeholder="Buscar producto" autocomplete="off" aria-label="Buscar en la tienda"></label>
+        <label class="field cut"><select id="torden" aria-label="Orden"><option value="">Destacados</option><option value="asc">Precio: menor</option><option value="desc">Precio: mayor</option></select></label>
+      </div>
+      {%- assign nombres = "" -%}{%- for p in site.data.productos -%}{%- for c in p.cat -%}{%- assign nombres = nombres | append: c | append: "," -%}{%- endfor -%}{%- endfor -%}
+      {%- assign todas = nombres | split: "," -%}{%- assign cats = todas | uniq %}
+      <div class="filters" id="tcats" role="group" aria-label="Categorías">
+        <button class="cut on" type="button" data-c="" aria-pressed="true">Todo<span class="n">{{ site.data.productos.size }}</span></button>
+        {% for c in cats %}{% assign n = 0 %}{% for t in todas %}{% if t == c %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}<button class="cut" type="button" data-c="{{ c }}" aria-pressed="false">{{ c }}<span class="n">{{ n }}</span></button>{% endfor %}
+      </div>
+      <div class="finder-status"><span class="mono" id="tcuenta" aria-live="polite">{{ site.data.productos.size }} productos</span></div>
+    </div>
+
+    <div class="grid3 prods" id="prods">{% for p in site.data.productos %}{% include producto.html %}{% endfor %}</div>
+    <p class="empty mono" id="tvacio" hidden>// Ningún producto coincide con la búsqueda</p>
+    <p class="nota-tienda">«Desde» indica el precio mínimo: en Gumroad puedes aportar más si quieres apoyar mi trabajo. El precio final y los impuestos se muestran allí antes de pagar. ¿Dudas con una compra? Mira la <a class="inline" href="{{ '/politica-de-devoluciones/' | relative_url }}">política de devoluciones</a> o <a class="inline" href="{{ '/contacto/' | relative_url }}">escríbeme</a>.</p>
+  </div>
+</section>
+
+<section class="tight" id="cursos-tienda">
+  <div class="wrap">
+    <div class="head center"><div class="label mono">Para aprender</div><h2>Cursos</h2></div>
+    {% if site.data.cursos.size > 0 %}<div class="grid3 prods">{% for p in site.data.cursos %}{% include producto.html %}{% endfor %}</div>
+    {% else %}<div class="cocina cut center">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 30h40v14a8 8 0 0 1-8 8H20a8 8 0 0 1-8-8zM6 34h6M52 34h6M10 30h44M27 24h10v6H27z"/><path class="humo" d="M22 18c-3-4 3-6 0-10M32 16c-3-4 3-6 0-10M42 18c-3-4 3-6 0-10"/></svg>
+      <h3>Estoy cocinando…</h3>
+      <p>Todavía no hay ningún curso publicado, pero ya están en el fuego. Mientras tanto, tienes más de 1.300 vídeos gratis en mi canal.</p>
+      <div class="actions"><a class="btn cut" href="{{ site.youtube }}" target="_blank" rel="noopener">Ver tutoriales gratis ↗</a><a class="btn ghost cut" href="{{ site.discord }}" target="_blank" rel="noopener">Avisos en Discord ↗</a></div>
+    </div>{% endif %}
+  </div>
+</section>
+
+<section class="tight" id="preguntas">
+  <div class="wrap narrow">
+    <div class="head center"><div class="label mono">Ayuda</div><h2>Preguntas frecuentes</h2></div>
+    <div class="faq">{% capture c %}{{ '/contacto/' | relative_url }}{% endcapture %}{% for f in site.data.faq %}
+      <details class="cut"><summary>{{ f.p }}</summary><div>{{ f.r | replace: '/contacto/', c }}</div></details>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include novedades.html %}
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"Tienda Zona Cero","itemListElement":[{% for p in site.data.productos %}{"@type":"ListItem","position":{{ forloop.index }},"item":{"@type":"Product","name":{{ p.nombre | jsonify }},"description":{{ p.desc | jsonify }},"image":{{ '/assets/img/tienda/' | append: p.img | absolute_url | jsonify }},"brand":{"@type":"Brand","name":"Zona Cero"},"offers":{"@type":"Offer","price":"{{ p.precio }}","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":{{ p.url | jsonify }}}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in site.data.faq %}{"@type":"Question","name":{{ f.p | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.r | strip_html | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

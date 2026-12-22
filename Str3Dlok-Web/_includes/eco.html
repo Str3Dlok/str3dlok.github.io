@@ -1,0 +1,12 @@
+{%- comment -%} Entrada de otra de mis webs. Usa la variable de bucle "p" (datos en _data/ecos.yml). {%- endcomment -%}
+{%- assign w = site.data.mundos[p.mundo] -%}{%- assign slug = p.ruta | split: '/' | last -%}{%- assign dia = p.fecha | date: '%Y-%m-%d' -%}
+<a class="post" href="{{ w.url }}{{ p.ruta }}" data-mundo="{{ p.mundo }}" data-tags="{{ p.tags | join: '|' }}" data-date="{{ p.fecha | date: '%Y-%m' }}" data-ts="{{ p.fecha | date: '%s' }}" data-text="{{ p.titulo | append: ' ' | append: p.texto | escape }}">
+  <div class="thumb cut"><img src="{{ '/assets/img/ecos/' | append: dia | append: '-' | append: slug | append: '.webp' | relative_url }}" alt="" width="168" height="126" loading="lazy" decoding="async"></div>
+  <div class="post-info">
+    <span class="origen mono">{{ w.nombre }}</span>
+    <h3>{{ p.titulo }}</h3>
+    <p>{{ p.texto }}</p>
+    <span class="leer mono">{{ w.leer }} ↗</span>
+  </div>
+  <time class="date mono" datetime="{{ dia }}">{{ p.fecha | date: '%d/%m/%Y' }}</time>
+</a>

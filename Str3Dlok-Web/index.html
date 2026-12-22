@@ -1,0 +1,85 @@
+---
+layout: default
+title: "Artista técnico 3D, docente e investigador"
+description: "Web de Alejandro Baeza (Str3Dlok): artista técnico 3D, docente e investigador predoctoral. Trabajos, blog, tesis doctoral, CHOPT y tienda Zona Cero."
+nav: inicio
+---
+<div class="wrap">
+  <div class="centro center">
+    <div class="nucleo" aria-hidden="true"><svg viewBox="0 0 344 344"><circle class="s-line" cx="172" cy="172" r="170"/><circle class="s-gold" cx="172" cy="172" r="170" stroke-dasharray="4 18"/></svg><img src="{{ '/assets/img/logo-header.webp' | relative_url }}" alt="" width="68" height="68"></div>
+    <div class="label mono">Alejandro Baeza · Str3Dlok</div>
+    <h1>Hago 3D, lo enseño <br>y ahora lo <span class="gold">investigo</span></h1>
+    <p class="lead">Artista técnico 3D, docente e investigador predoctoral. Aquí empieza todo lo que hago: elige por dónde quieres entrar.</p>
+  </div>
+
+  <!-- Ramas: una línea del centro a cada puerta (se dibujan solas según el número de webs) -->
+  {%- assign total = site.data.mundos | size -%}
+  <svg class="ramas" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">{% for w in site.data.mundos %}{% assign x = forloop.index0 | times: 2.0 | plus: 1 | times: 50.0 | divided_by: total %}<path data-mundo="{{ w[0] }}" d="M50 14L{{ x }} 28V40"/>{% endfor %}<path d="M50 0V14"/></svg>
+
+  <div class="puertas" id="puertas">
+    {% for par in site.data.mundos %}{% assign w = par[1] %}<a class="puerta cut gc" href="{{ w.url }}" data-mundo="{{ w.id }}">
+      <div class="puerta-dir mono"><i></i><span>{{ w.dir }}</span><em>↗</em></div>
+      <div class="puerta-img"><img src="{{ '/assets/img/puertas/' | append: w.id | append: '.webp' | relative_url }}" alt="{{ w.alt }}" width="960" height="600"{% if forloop.first %} fetchpriority="high"{% endif %}></div>
+      <div class="puerta-txt">
+        <h2>{{ w.titulo }}</h2>
+        <strong>{{ w.lema }}</strong>
+        <p>{{ w.texto }}</p>
+        <div class="tags">{% for g in w.tags %}<span class="tag">{{ g }}</span>{% endfor %}</div>
+        <span class="btn lleno cut">{{ w.boton }} <b>↗</b></span>
+      </div>
+    </a>{% endfor %}
+  </div>
+</div>
+
+<section id="ultimo">
+  <div class="wrap narrow">
+    <div class="head center">
+      <div class="label mono">De todas mis webs</div>
+      <h2>Últimas noticias</h2>
+    </div>
+    <div class="list">{% for p in site.data.ecos limit:4 %}{% include eco.html %}{% endfor %}</div>
+    <div class="center mas"><a class="btn ghost cut" href="{{ '/blog/' | relative_url }}">Todo el blog →</a></div>
+  </div>
+</section>
+
+<section class="tight" id="trabajos-inicio">
+  <div class="wrap">
+    <div class="head center"><div class="label mono">Trabajos</div><h2>Un poco de lo que he hecho</h2></div>
+    <div class="galeria">
+      <figure class="cut"><button type="button" class="ampliar" data-titulo="Criatura del bosque" aria-label="Ampliar: Criatura del bosque"><img src="{{ '/assets/img/trabajos/criatura-naturaleza.webp' | relative_url }}" alt="Criatura hecha de ramas y cráneos en un bosque" width="800" height="800" loading="lazy" decoding="async"></button></figure>
+      <figure class="cut"><button type="button" class="ampliar" data-titulo="Robot espía" aria-label="Ampliar: Robot espía"><img src="{{ '/assets/img/trabajos/robot-espia.webp' | relative_url }}" alt="Robot espía en la oscuridad con linternas" width="800" height="800" loading="lazy" decoding="async"></button></figure>
+      <figure class="cut"><button type="button" class="ampliar" data-titulo="Personaje robot" aria-label="Ampliar: Personaje robot"><img src="{{ '/assets/img/trabajos/personaje-robot.webp' | relative_url }}" alt="Personaje robot con orejas de conejo sobre una peana de césped" width="800" height="800" loading="lazy" decoding="async"></button></figure>
+      <figure class="cut"><button type="button" class="ampliar" data-titulo="Atrapasueños" aria-label="Ampliar: Atrapasueños"><img src="{{ '/assets/img/trabajos/atrapasuenos.webp' | relative_url }}" alt="Atrapasueños en movimiento con plumas moradas" width="800" height="800" loading="lazy" decoding="async"></button></figure>
+      <figure class="cut"><button type="button" class="ampliar" data-titulo="Metal fundido" aria-label="Ampliar: Metal fundido"><img src="{{ '/assets/img/trabajos/colores.webp' | relative_url }}" alt="Esferas metálicas fundidas de colores" width="800" height="800" loading="lazy" decoding="async"></button></figure>
+    </div>
+    <div class="center mas"><p class="marcas-linea">También he trabajado en proyectos para Coca-Cola, Estrella Galicia, Cupra, Ikea y El Corte Inglés.</p><a class="btn ghost cut" href="{{ '/trabajos/' | relative_url }}">Ver trabajos →</a></div>
+  </div>
+</section>
+
+<section class="tight" id="canal">
+  <div class="wrap">
+    <div class="canal cut">
+      <div>
+        <h2>El canal donde empezó todo</h2>
+        <p>Con la llegada del COVID abrí un canal de YouTube para divulgar sobre Blender. Ahí siguen todos los tutoriales, gratis.</p>
+        <a class="btn ghost cut" href="https://www.youtube.com/@str3dlok" target="_blank" rel="noopener">Ver el canal ↗</a>
+      </div>
+      <div class="dato"><b>+1.300</b><span>vídeos publicados</span></div>
+      <div class="dato"><b>+20.700</b><span>suscriptores</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="quien">
+  <div class="wrap">
+    <div class="ficha">
+      <figure class="cut"><img src="{{ '/assets/img/alejandro-baeza.webp' | relative_url }}" alt="Alejandro Baeza (Str3Dlok)" width="524" height="788" loading="lazy" decoding="async"></figure>
+      <div>
+        <div class="label mono">Quién soy</div>
+        <h2>De los caballos a los polígonos</h2>
+        <p class="lead">Empecé en la equitación y terminé en los videojuegos. Por el camino he modelado, animado, hecho rigging, dirigido proyectos y dado clase.</p>
+        <div class="actions"><a class="btn cut" href="{{ '/sobre-mi/' | relative_url }}">Mi trayectoria →</a><a class="btn ghost cut" href="{{ '/sobre-mi/#contacto' | relative_url }}">Escríbeme</a></div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-theme="oscuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- comment -%} Seguridad: solo se cargan archivos propios. Si cambias el script de tema, recalcula su hash (ver README). {%- endcomment %}
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-A0KwjUNuGROqtTHyadK2J9yMGhDTJarbPiFv2ynoTHk='; style-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0a0b0d">
+<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+{% seo %}
+<meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large, max-snippet:-1' }}">
+<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<a class="saltar mono" href="#contenido">Saltar al contenido</a>
+<div class="bg-fx" aria-hidden="true"><div class="trama"></div><canvas class="fx-flow"></canvas><canvas class="fx-pix"></canvas></div>
+<nav class="red" aria-label="Mis webs"><div class="wrap">
+  <a href="{{ site.web_principal }}" data-mundo="personal"><i></i>Str3Dlok</a><a href="{{ '/' | relative_url }}" class="aqui" data-mundo="zona-cero"><i></i>Zona Cero</a><a href="{{ site.web_tesis }}" data-mundo="tesis"><i></i>Tesis</a><a href="{{ site.web_chopt }}" data-mundo="chopt"><i></i>CHOPT</a>
+</div></nav>
+<header id="top">
+  <div class="wrap">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="Zona Cero, inicio">{% include logo.svg %}<span>ZONA <b>CERO</b></span></a>
+    <nav aria-label="Principal">
+      <a href="{{ '/' | relative_url }}" {% if page.nav == 'inicio' %}class="active" aria-current="page"{% endif %}>Inicio</a>
+      <a href="{{ '/tienda/' | relative_url }}" {% if page.nav == 'tienda' %}class="active" aria-current="page"{% endif %}>Tienda</a>
+      <a href="{{ '/contacto/' | relative_url }}" {% if page.nav == 'contacto' %}class="active" aria-current="page"{% endif %}>Sobre mí y contacto</a>
+    </nav>
+    <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema"><span class="dot"></span><span class="theme-name mono">Oscuro</span></button>
+  </div>
+</header>
+
+<main id="contenido">
+{{ content }}
+</main>
+
+<div class="ai-note"><p>Esta web se ha creado con el apoyo de herramientas de inteligencia artificial, bajo la dirección y revisión del autor.</p></div>
+
+<footer id="bottom">
+  <div class="wrap pie">
+    <div class="pie-marca">
+      <a class="logo" href="{{ '/' | relative_url }}" aria-label="Zona Cero, inicio">{% include logo.svg %}<span>ZONA <b>CERO</b></span></a>
+      <p>En Zona Cero <b>“nunca dejamos de aprender”</b>.</p>
+      {% include social.html %}
+    </div>
+    <nav aria-label="Páginas"><h2 class="mono">Páginas</h2>
+      <a href="{{ '/' | relative_url }}">Inicio</a><a href="{{ '/tienda/' | relative_url }}">Tienda</a><a href="{{ '/contacto/' | relative_url }}">Sobre mí y contacto</a>
+    </nav>
+    <nav aria-label="Textos legales"><h2 class="mono">Textos legales</h2>
+      <a href="{{ '/aviso-legal/' | relative_url }}">Aviso legal</a><a href="{{ '/politica-de-privacidad/' | relative_url }}">Privacidad</a><a href="{{ '/politica-de-cookies/' | relative_url }}">Cookies</a><a href="{{ '/politica-de-devoluciones/' | relative_url }}">Devoluciones</a><a href="{{ '/declaracion-de-accesibilidad/' | relative_url }}">Accesibilidad</a>
+    </nav>
+    <nav aria-label="Más de Str3Dlok"><h2 class="mono">Más de Str3Dlok</h2>
+      <a href="{{ site.web_principal }}">Web principal ↗</a><a href="{{ site.web_tesis }}">Tesis doctoral ↗</a><a href="{{ site.web_chopt }}">CHOPT ↗</a>
+    </nav>
+  </div>
+  <div class="wrap copy"><span class="mono">© {{ 'now' | date: '%Y' }} Zona Cero · Str3Dlok</span><span class="mono">Sin cookies ni rastreo</span></div>
+</footer>
+
+<button class="scroll-btn cut" id="scroll-btn" type="button" aria-label="Ir abajo" hidden><span>↓</span></button>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% if page.script %}<script src="{{ page.script | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+</body>
+</html>

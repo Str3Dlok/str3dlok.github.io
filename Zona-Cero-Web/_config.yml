@@ -1,0 +1,56 @@
+# Configuración del sitio · Zona Cero
+title: "Zona Cero"
+tagline: "Cursos y productos 3D, Blender y videojuegos"
+description: "Productos 3D y contenido educativo de Blender y videojuegos creados por Alejandro Baeza (Str3Dlok). Assets, personajes y plantillas con compra segura en Gumroad."
+author:
+  name: "Alejandro Baeza"
+  twitter: str3dlok
+  url: "https://str3dlok.github.io/"
+lang: es
+locale: es_ES
+# Dirección provisional. Al pasar a zona-cero.es: url "https://zona-cero.es" y baseurl ""
+url: "https://str3dlok.github.io"
+baseurl: "/Zona-Cero-Web"
+timezone: Europe/Madrid
+
+# Datos propios (se usan en plantillas)
+web_principal: "https://str3dlok.github.io/"
+web_tesis: "https://str3dlok.github.io/Tesis-Web/"
+web_chopt: "https://str3dlok.github.io/CHOPT-Web/"
+gumroad: "https://str3dlok.gumroad.com/"
+email: "str3dlok@gmail.com"
+discord: "https://discord.com/invite/SbgE4va"
+patreon: "https://www.patreon.com/join/Str3dlok"
+youtube: "https://www.youtube.com/@str3dlok"
+
+logo: /assets/img/apple-touch-icon.png
+twitter:
+  username: str3dlok
+  card: summary_large_image
+social:
+  name: "Zona Cero"
+  links:
+    - https://str3dlok.github.io/
+    - https://str3dlok.gumroad.com/
+    - https://www.youtube.com/@str3dlok
+    - https://www.patreon.com/Str3dlok
+    - https://www.artstation.com/str3dlok
+    - https://sketchfab.com/str3dlok
+    - https://www.linkedin.com/in/alejandro-baeza-fernandez-str3dlok/
+    - https://www.instagram.com/str3dlok
+    - https://x.com/str3dlok
+
+defaults:
+  - scope: { path: "" }
+    values:
+      image: { path: /assets/img/og-image.png, width: 1200, height: 630, alt: "Zona Cero · Cursos y productos 3D" }
+
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+exclude:
+  - README.md
+  - SECURITY.md

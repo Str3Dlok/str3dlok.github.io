@@ -1,0 +1,43 @@
+# Mis otras webs. De aquí salen la barra superior, las puertas de la portada, el blog, los enlaces y el pie.
+# Para cambiar una dirección (por ejemplo, al pasar una web a su propio dominio) basta con cambiar "url" y "dir".
+# Para añadir una web: copia un bloque, añade su color en assets/css/style.css y su imagen en assets/img/puertas/ (960x600).
+zona-cero:
+  id: zona-cero
+  nombre: "Zona Cero"
+  url: "https://str3dlok.github.io/Zona-Cero-Web/"
+  dir: "str3dlok.github.io/Zona-Cero-Web"
+  titulo: "Entra en Zona Cero"
+  lema: "Mi tienda y mis servicios"
+  texto: "Personajes, assets y plantillas 3D listos para tus proyectos, y los servicios que ofrezco: clases, formación para empresas y ponencias."
+  tags: ["Productos 3D", "Servicios", "Patreon"]
+  boton: "Ir a Zona Cero"
+  leer: "Leer en Zona Cero"
+  corto: "Productos 3D y servicios"
+  alt: "Personaje low poly con forma de calavera y un ojo enorme, render de Str3Dlok"
+tesis:
+  id: tesis
+  nombre: "Tesis"
+  url: "https://str3dlok.github.io/Tesis-Web/"
+  dir: "str3dlok.github.io/Tesis-Web"
+  titulo: "Entra en la web de mi tesis doctoral"
+  lema: "Mi investigación, paso a paso"
+  texto: "Cómo digitalizar patrimonio cultural en 3D con técnicas de videojuegos, contado en una bitácora que voy actualizando."
+  tags: ["Bitácora", "Líneas de investigación", "Flujo de trabajo"]
+  boton: "Ir a la web de la tesis"
+  leer: "Leer en la web de la tesis"
+  corto: "Bitácora de mi investigación"
+  alt: "Jarrón dibujado mitad en malla y mitad en nube de puntos, rodeado de cámaras"
+chopt:
+  id: chopt
+  nombre: "CHOPT"
+  url: "https://str3dlok.github.io/CHOPT-Web/"
+  dir: "str3dlok.github.io/CHOPT-Web"
+  titulo: "Prueba CHOPT, mi archivo 3D"
+  lema: "La aplicación de la tesis, en desarrollo"
+  texto: "Un prototipo para ver, anotar y comparar patrimonio en 3D desde el navegador, con piezas de ejemplo inventadas."
+  tags: ["Visor 3D", "Marcadores", "Versiones"]
+  boton: "Abrir CHOPT"
+  leer: "Ver en CHOPT"
+  corto: "Archivo 3D de patrimonio, en desarrollo"
+  sin_blog: true   # quitar cuando haya entradas suyas en el blog
+  alt: "Visor de CHOPT con una vasija de ejemplo en 3D"

@@ -1,0 +1,12 @@
+{%- comment -%} Entrada propia. Usa la variable de bucle "p". {%- endcomment -%}
+{%- assign w = site.data.mundos[p.mundo] -%}
+<a class="post" href="{{ p.url | relative_url }}" data-mundo="{{ p.mundo | default: 'personal' }}" data-tags="{{ p.tags | join: '|' }}" data-date="{{ p.date | date: '%Y-%m' }}" data-ts="{{ p.date | date: '%s' }}" data-text="{{ p.title | append: ' ' | append: p.description | append: ' ' | append: p.resumen | escape }}">
+  <div class="thumb cut"><img src="{{ p.image | relative_url }}" alt="" width="168" height="126" loading="lazy" decoding="async"></div>
+  <div class="post-info">
+    <span class="origen mono">{{ w.nombre | default: 'Personal' }}</span>
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.description }}</p>
+    <span class="leer mono">Leer aquí →</span>
+  </div>
+  <time class="date mono" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%d/%m/%Y' }}</time>
+</a>

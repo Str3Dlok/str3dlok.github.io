@@ -1,0 +1,48 @@
+# Configuración · web personal de Str3Dlok (página principal de toda la red)
+title: "Str3Dlok"
+tagline: "Alejandro Baeza · 3D, docencia e investigación"
+description: "Web de Alejandro Baeza (Str3Dlok), artista técnico 3D, docente e investigador predoctoral."
+author:
+  name: "Alejandro Baeza"
+  twitter: str3dlok
+  url: "https://str3dlok.github.io/sobre-mi/"
+lang: es
+locale: es_ES
+# Esta web ocupa la raíz de la dirección, por eso baseurl está vacío
+url: "https://str3dlok.github.io"
+baseurl: ""
+timezone: Europe/Madrid
+# Las direcciones de las demás webs están en _data/mundos.yml
+
+logo: /assets/img/apple-touch-icon.png
+twitter:
+  username: str3dlok
+  card: summary_large_image
+social:
+  type: Person
+  name: "Alejandro Baeza"
+  links:
+    - https://www.youtube.com/@str3dlok
+    - https://www.artstation.com/str3dlok
+    - https://www.linkedin.com/in/alejandro-baeza-fernandez-str3dlok/
+    - https://www.instagram.com/str3dlok
+    - https://x.com/str3dlok
+
+webmaster_verifications:
+  google: c5AH2lvs5d-EG_t9KSK8-isewRpAMYWAOZnYVI-Ov6Y
+
+permalink: /blog/:year/:month/:day/:title/
+defaults:
+  - scope: { path: "" }
+    values:
+      image: { path: /assets/img/og-image.png, width: 1200, height: 630, alt: "Str3Dlok · Alejandro Baeza" }
+  - scope: { path: "", type: posts }
+    values: { layout: post, nav: blog, author: "Alejandro Baeza" }
+feed:
+  path: feed.xml
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+exclude: [README.md]

@@ -1,0 +1,11 @@
+# CURSOS. Mientras esté vacío, la tienda muestra el mensaje "Estoy cocinando…".
+# Cuando publiques uno en Gumroad, quita las almohadillas, rellena los datos y sube la imagen a assets/img/tienda/ (WebP 960x540).
+# - id: curso-ejemplo
+#   nombre: "Nombre del curso"
+#   precio: 20
+#   url: https://str3dlok.gumroad.com/l/...
+#   img: curso-ejemplo.webp
+#   alt: "Descripción de la imagen"
+#   cat: [curso, principiante]
+#   desc: "De qué va el curso, en una o dos frases."
+#   incluye: ["Horas de vídeo", "Archivos .blend", "Documentos y referencias"]

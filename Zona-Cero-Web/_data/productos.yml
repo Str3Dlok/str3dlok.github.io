@@ -1,0 +1,95 @@
+# PRODUCTOS DE LA TIENDA (los cursos van en cursos.yml). Cada bloque es una ficha; el botón lleva a su página de Gumroad.
+# Para añadir un producto: publícalo en Gumroad, copia un bloque, cambia los datos y sube la imagen a assets/img/tienda/ (WebP 960x540).
+# precio: mínimo en euros · libre: true si en Gumroad se puede pagar más · destacado: true para que salga en Inicio
+- id: female-base-mesh
+  nombre: "Female Base Mesh + Ropa + Rig"
+  precio: 15
+  libre: true
+  destacado: true
+  url: https://str3dlok.gumroad.com/l/female_base_mesh
+  img: female-base-mesh.webp
+  alt: "Cuatro modelos 3D de personaje femenino con distintos conjuntos de ropa"
+  cat: [3d, personajes]
+  desc: "Base de personaje mujer optimizada para animación y videojuegos, con ropa y rig listo para animar."
+  incluye: ["Modelo a escala (1,80 m)", "4 conjuntos de ropa: camiseta, pantalón y zapatos", "Retopología manual", "Ojos e interior de boca modelados", "UV de personaje y ropa", "Rig listo para animar (Rigify) con pesos", "13 FBX, archivo .blend y materiales básicos", "1.800 quads (2.482 con boca) + 1.772 de ropa"]
+- id: male-base-mesh
+  nombre: "Male Base Mesh + Ropa + Rig"
+  precio: 15
+  libre: true
+  destacado: true
+  url: https://str3dlok.gumroad.com/l/male_base_mesh
+  img: male-base-mesh.webp
+  alt: "Cuatro modelos 3D de personaje masculino con distintos conjuntos de ropa"
+  cat: [3d, personajes]
+  desc: "Base de personaje hombre optimizada para animación y videojuegos, con ropa y rig listo para animar."
+  incluye: ["Modelo a escala (1,80 m)", "4 conjuntos de ropa: camiseta, pantalón y zapatos", "Retopología manual", "Ojos e interior de boca modelados", "UV de personaje y ropa", "Rig listo para animar (Rigify) con pesos", "13 FBX, archivo .blend y materiales básicos", "1.639 quads (2.321 con boca) + 1.443 de ropa"]
+- id: pack-plantas
+  nombre: "Pack Macetas con Plantas y Materiales Procedurales"
+  precio: 5
+  libre: true
+  destacado: true
+  url: https://str3dlok.gumroad.com/l/pack_plantas_1
+  img: pack-plantas.webp
+  alt: "Ocho plantas 3D en macetas de cemento y arcilla"
+  cat: [3d, assets]
+  desc: "8 plantas con macetas, jarrones y platos, optimizadas para videojuegos y subdivisión por creases."
+  incluye: ["18 modelos: 8 plantas, 4 macetas, 4 jarrones y 2 platos", "UV creadas", "Plantas generadas con Sapling Tree Gen", "3 materiales procedurales: cemento, arcilla y hoja (requieren bake para motor)", "18 FBX y archivo .blend", "Macetas, jarrones y platos: 280 quads · plantas: 2.950 quads"]
+- id: pack-sillas
+  nombre: "Pack de Sillas Variadas y Materiales Procedurales"
+  precio: 5
+  libre: true
+  url: https://str3dlok.gumroad.com/l/pack_sillas_1
+  img: pack-sillas.webp
+  alt: "Ocho sillas 3D de madera y metal"
+  cat: [3d, assets]
+  desc: "8 sillas optimizadas para videojuegos y preparadas para subdivisión por creases."
+  incluye: ["8 modelos de sillas", "UV creadas", "Flujo de trabajo con creases", "2 materiales procedurales: madera refinada y aluminio (requieren bake para motor)", "8 FBX y archivo .blend"]
+- id: pack-mesas
+  nombre: "Pack Mesas Variadas con Materiales Procedurales"
+  precio: 5
+  libre: true
+  url: https://str3dlok.gumroad.com/l/pack_mesas_1
+  img: pack-mesas.webp
+  alt: "Ocho mesas 3D de madera con patas de metal"
+  cat: [3d, assets]
+  desc: "8 mesas optimizadas para videojuegos y preparadas para subdivisión por creases."
+  incluye: ["8 modelos de mesas", "UV creadas", "Flujo de trabajo con creases", "2 materiales procedurales: madera refinada y aluminio (requieren bake para motor)", "8 FBX y archivo .blend"]
+- id: pack-estanterias
+  nombre: "Pack Estanterías con Materiales Procedurales"
+  precio: 5
+  libre: true
+  url: https://str3dlok.gumroad.com/l/pack_estanterias_1
+  img: pack-estanterias.webp
+  alt: "Ocho estanterías 3D de madera y metal"
+  cat: [3d, assets]
+  desc: "8 estanterías optimizadas para videojuegos y preparadas para subdivisión por creases."
+  incluye: ["8 modelos de estanterías", "UV creadas", "Flujo de trabajo con creases", "2 materiales procedurales: madera refinada y aluminio (requieren bake para motor)", "8 FBX y archivo .blend"]
+- id: hombre-lowpoly
+  nombre: "Hombre Low Poly"
+  precio: 2
+  url: https://str3dlok.gumroad.com/l/hombre-low-poly
+  img: hombre-lowpoly.webp
+  alt: "Malla de un cuerpo masculino low poly vista en Blender"
+  cat: [3d, personajes]
+  desc: "Geometría base de hombre enfocada a esculpido, animación y videojuegos, con retopología a mano."
+  incluye: ["Cuerpo sin accesorios", "Retopología hecha a mano", "UV creadas (1 UDIM)", "4.378 quads", "Formato FBX", "Licencia CC BY-NC-SA 4.0"]
+- id: mujer-lowpoly
+  nombre: "Mujer Low Poly"
+  precio: 2
+  libre: true
+  url: https://str3dlok.gumroad.com/l/mujer-lowpoly
+  img: mujer-lowpoly.webp
+  alt: "Malla de un cuerpo femenino low poly vista en Blender"
+  cat: [3d, personajes]
+  desc: "Geometría base de mujer enfocada a esculpido, animación y videojuegos, con retopología a mano."
+  incluye: ["Cuerpo sin accesorios", "Retopología hecha a mano", "UV creadas (1 UDIM)", "4.454 quads", "Formato FBX"]
+- id: template-cv
+  nombre: "Template Curriculum Vitae PSD"
+  precio: 2
+  libre: true
+  url: https://str3dlok.gumroad.com/l/cv
+  img: template-cv.webp
+  alt: "Muestra de la plantilla de currículum en Photoshop"
+  cat: [template, cv]
+  desc: "Plantilla de currículum A4 para Photoshop, organizada por carpetas para cambiar color y contenido fácilmente."
+  incluye: ["Archivo PSD (Photoshop 2023) en formato A4", "Capas organizadas por carpetas", "Máscaras y filtros para cambiar la gama de color", "PNG de ejemplo"]

@@ -1,0 +1,15 @@
+# Niveles de Patreon. El botón lleva a la dirección "patreon" de _config.yml.
+- nombre: "STALKER"
+  precio: 5
+  incluye:
+    - "Apoyas el canal y ayudas a que siga creando tutoriales"
+    - "Noticias y novedades de cada proyecto"
+    - "Consulta y acceso a canales privados"
+- nombre: "MONOLITH"
+  precio: 25
+  destacado: true
+  incluye:
+    - "Todo lo del nivel STALKER"
+    - "Acceso exclusivo a los contenidos que subo a Patreon con cada vídeo"
+    - "Archivos originales .blend de los vídeos"
+    - "Todo lo publicado desde los inicios del canal"

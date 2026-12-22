@@ -1,0 +1,120 @@
+---
+layout: default
+title: "Cursos y productos 3D, Blender y videojuegos"
+description: "Aprende 3D con los tutoriales y productos de Alejandro Baeza (Str3Dlok): Blender, videojuegos y publicidad. Contenido descargable con compra segura en Gumroad."
+nav: inicio
+redirect_from: [/blog-portfolio/, /blog/, /ejemplo-de-noticia-blog/]
+---
+<div class="wrap">
+  <div class="hero hero-z">
+    <div class="hero-txt">
+      <div class="label mono">Contenido online y descargable</div>
+      <h1>¡Aprende 3D con mis <span class="gold">tutoriales, cursos y productos</span>!</h1>
+      <p class="lead">Soy Alejandro Baeza (Str3Dlok): creador de contenido en YouTube, ponente, titulado en Diseño de Videojuegos y con más de 5 años de experiencia profesional en Blender.</p>
+      <div class="actions">
+        <a class="btn cut" href="{{ '/tienda/' | relative_url }}">Explorar productos →</a>
+        <a class="btn ghost cut" href="https://www.youtube.com/watch?v=XHOmBV4js_E" target="_blank" rel="noopener">▶ Ver vídeo</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <svg viewBox="0 0 344 344" aria-hidden="true"><circle class="s-faint" cx="172" cy="172" r="170"/><circle class="s-gold" cx="172" cy="172" r="170" stroke-dasharray="4 18"/></svg>
+      <figure class="cut gc"><img src="{{ '/assets/img/galeria/personaje-robot.webp' | relative_url }}" alt="Personaje robot con orejas de conejo, render final de Str3Dlok" width="767" height="788" fetchpriority="high"></figure>
+    </div>
+  </div>
+</div>
+
+<section class="tight" id="que-obtienes">
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">Qué encontrarás</div>
+      <h2>¿Qué puedes obtener en Zona Cero?</h2>
+      <p class="lead">Contenido educativo en forma de vídeos y productos, hechos por mí a partir de años de experiencia en el sector técnico.</p>
+    </div>
+    <div class="obten">
+      <figure class="cut gc"><img src="{{ '/assets/img/galeria/lowpoly.webp' | relative_url }}" alt="Personaje low poly con forma de calavera, diseño de Str3Dlok" width="800" height="800" loading="lazy"></figure>
+      <div class="card cut gc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.5 9 2.5 12 0v-5.5M22 9v6"/></svg><h3>Cursos</h3><p>Los estoy preparando para distintos niveles, con una estructura clara y material aparte de los propios vídeos: prácticas, consejos y archivos 3D.</p></div>
+      <div class="card cut gc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><h3>Productos</h3><p>Archivos y contenidos 3D que preparo teniendo en cuenta los flujos de trabajo de una pipeline de videojuegos AAA.</p></div>
+      <div class="card cut gc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h13v10H8l-5 4zM19 8h2v13l-4-3h-7"/></svg><h3>Conocimientos profesionales</h3><p>He trabajado como freelance y en equipos, así que enseño con casos reales para que ganes soltura con las herramientas y mejores tus flujos de trabajo.</p></div>
+      <div class="card cut gc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8M9.5 9l2 2 3-3.5"/></svg><h3>Contenidos de calidad</h3><p>Vídeos con audio e imagen cuidados y procesos explicados al detalle, y productos optimizados según los estándares de la industria para todo tipo de proyectos.</p></div>
+    </div>
+    {% include cifras.html %}
+  </div>
+</section>
+
+<section class="tight" id="destacados">
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">Tienda</div>
+      <h2>Productos destacados</h2>
+      <p class="lead">Una selección de mi tienda. La compra y la descarga se hacen de forma segura en Gumroad.</p>
+    </div>
+    <div class="grid3 prods">{% assign dest = site.data.productos | where: "destacado", true %}{% for p in dest limit:3 %}{% include producto.html %}{% endfor %}</div>
+    <div class="center mas"><a class="btn ghost cut" href="{{ '/tienda/' | relative_url }}">Ver toda la tienda →</a></div>
+  </div>
+</section>
+
+<section class="tight" id="cursos">
+  <div class="wrap">
+    <div class="banda cut gc">
+      <img src="{{ '/assets/img/galeria/radiacion.webp' | relative_url }}" alt="Señal de peligro por radiación en un jardín, render de Str3Dlok" width="800" height="800" loading="lazy">
+      <div>
+        <div class="label mono">Formación</div>
+        <h2>Aprende a tu ritmo y mejora tu nivel técnico</h2>
+        <p>En mi canal tienes más de 1.300 vídeos gratis, y ya estoy cocinando los primeros cursos. La idea no es solo que aprendas a usar los programas de manera profesional, sino que sepas plantear mejor tus proyectos.</p>
+        <div class="actions"><a class="btn cut" href="{{ site.youtube }}" target="_blank" rel="noopener">Tutoriales gratis ↗</a><a class="btn ghost cut" href="{{ '/tienda/' | relative_url }}">Explorar productos →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="galeria">
+  <div class="wrap">
+    <div class="head center"><div class="label mono">Galería</div><h2>Algunos de mis trabajos</h2></div>
+    <div class="galeria">
+      <figure class="cut"><img src="{{ '/assets/img/galeria/criatura-naturaleza.webp' | relative_url }}" alt="Criatura hecha de ramas y cráneos en un bosque" width="787" height="788" loading="lazy"></figure>
+      <figure class="cut"><img src="{{ '/assets/img/galeria/robot-espia.webp' | relative_url }}" alt="Robot espía en la oscuridad con linternas" width="800" height="800" loading="lazy"></figure>
+      <figure class="cut"><img src="{{ '/assets/img/galeria/manos.webp' | relative_url }}" alt="Composición de manos en diferentes poses" width="787" height="788" loading="lazy"></figure>
+      <figure class="cut"><img src="{{ '/assets/img/galeria/atrapasuenos.webp' | relative_url }}" alt="Atrapasueños en movimiento con plumas moradas" width="787" height="788" loading="lazy"></figure>
+      <figure class="cut"><img src="{{ '/assets/img/galeria/colores.webp' | relative_url }}" alt="Esferas metálicas fundidas de colores" width="800" height="800" loading="lazy"></figure>
+    </div>
+    <div class="center mas"><a class="btn ghost cut" href="https://www.artstation.com/str3dlok" target="_blank" rel="noopener">Portfolio en ArtStation ↗</a></div>
+  </div>
+</section>
+
+<section class="tight" id="creador">
+  <div class="wrap narrow">
+    <div class="head center">
+      <div class="label mono">Quién soy</div>
+      <h2>Una sola persona detrás de todo</h2>
+      <p class="lead">Zona Cero lo llevo yo solo: los contenidos, los productos y la gestión de la web. Soy generalista 3D, artista técnico, director artístico y docente, con experiencia en empresas y ponencias.</p>
+    </div>
+    {% include apoyo.html %}
+    <div class="center mas"><a class="btn ghost cut" href="{{ '/contacto/' | relative_url }}">Conóceme y contacta →</a></div>
+  </div>
+</section>
+
+<section class="tight" id="packs">
+  <div class="wrap narrow">
+    <div class="head center"><div class="label mono">Suscripción en Patreon</div><h2>Apoya el canal y accede a contenido exclusivo</h2></div>
+    <div class="packs">{% for k in site.data.packs %}
+      <div class="pack cut{% if k.destacado %} gc{% endif %}">
+        <h3 class="mono">{{ k.nombre }}</h3>
+        <div class="pack-precio"><b>{{ k.precio }} €</b><span class="mono">al mes</span></div>
+        <ul>{% for i in k.incluye %}<li>{{ i }}</li>{% endfor %}</ul>
+        <a class="btn{% unless k.destacado %} ghost{% endunless %} cut" href="{{ site.patreon }}" target="_blank" rel="noopener" aria-label="Suscribirme a {{ k.nombre }} en Patreon">Unirme en Patreon ↗</a>
+      </div>{% endfor %}
+    </div>
+    <p class="nota-tienda">La suscripción se gestiona en Patreon: allí ves el precio final con impuestos y puedes cancelarla cuando quieras.</p>
+  </div>
+</section>
+
+<section class="tight" id="opiniones">
+  <div class="wrap">
+    <div class="head center"><div class="label mono">Opiniones</div><h2>Qué dicen de mis tutoriales</h2></div>
+    <div class="opis">{% for o in site.data.opiniones %}
+      <figure class="card cut"><blockquote>{{ o.texto }}</blockquote><figcaption><b>{{ o.autor }}</b><span class="mono">YouTube · {{ o.video }}</span></figcaption></figure>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include novedades.html %}

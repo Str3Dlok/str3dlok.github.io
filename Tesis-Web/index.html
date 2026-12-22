@@ -1,0 +1,88 @@
+---
+layout: default
+title: "Tesis doctoral y herramienta para patrimonio 3D"
+description: "Tesis doctoral de Alejandro Baeza (Str3Dlok) y CHOPT, su aplicación en desarrollo para digitalizar, optimizar y visualizar patrimonio cultural en 3D."
+nav: inicio
+---
+<div class="wrap">
+  <div class="hero center">
+    <!-- Visual de fondo: malla 3D ligera en SVG -->
+    <div class="hero-ring" aria-hidden="true"><svg viewBox="0 0 344 344"><circle class="s-line" cx="172" cy="172" r="170"/><circle class="s-gold" cx="172" cy="172" r="170" stroke-dasharray="4 18"/></svg></div>
+    <svg class="hero-bg" viewBox="0 0 400 400" aria-hidden="true">
+      <g class="s-dim"><path d="M200 70 310 133.5v127L200 324 90 260.5v-127z"/><path d="M200 70v254M90 133.5l110 63.5 110-63.5"/>
+        <path class="s-faint" d="M145 101.75l110 63.5M255 101.75l-110 63.5M90 197l110 63.5 110-63.5M145 292.25V165.25M255 292.25V165.25"/></g>
+      <g class="f-gold"><circle cx="200" cy="197" r="3"/><circle cx="310" cy="133.5" r="2.5"/><circle cx="90" cy="260.5" r="2.5"/><circle cx="200" cy="70" r="2.5"/></g>
+    </svg>
+    <div class="label mono">Tesis doctoral · 2026 — 2030</div>
+    <h1>Experiencias virtuales<br>de patrimonio <span class="gold">cultural</span></h1>
+    <p class="lead">Un flujo de trabajo validable y replicable, pensado para cualquier persona: digitalizar patrimonio con la fiabilidad que exigen restauradores y especialistas, sin necesidad de ser experto. Todo ese conocimiento se reunirá en una aplicación: <a class="inline" href="#chopt">CHOPT</a>.</p>
+    <div class="actions">
+      <a class="btn cut" href="{{ '/bitacora/' | relative_url }}">Ver avances →</a>
+      <a class="btn ghost cut" href="#lineas">Explorar ↓</a>
+    </div>
+    <div class="stats">
+      <div><b>3</b><span class="mono">Líneas</span></div>
+      <div><b>2030</b><span class="mono">Defensa prevista</span></div>
+      <div><b>{{ site.posts.size | prepend: '0' | slice: -2, 2 }}</b><span class="mono">Entradas</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="tight" id="lineas">
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">Líneas de investigación</div>
+      <h2>Tres frentes, un <a class="inline" href="#flujo">mismo flujo</a></h2>
+    </div>
+    <div class="grid3 lines">
+      <div class="card cut gc"><div class="num">A</div><span class="tag a">Escaneado · Procesado · Visualización</span><h3>Digitalización 3D con técnicas de videojuegos</h3><p>Técnicas de videojuegos y de alta tecnología aplicadas a todo el proceso: desde el escaneado hasta el procesado y la visualización final del patrimonio cultural.</p></div>
+      <div class="card cut gc"><div class="num">B</div><span class="tag">Estándar técnico</span><h3>Universalización de procesos</h3><p>Procesos de digitalización estandarizados y replicables a nivel técnico, para que cualquier persona pueda aplicarlos con garantías.</p></div>
+      <div class="card cut gc"><div class="num">C</div><span class="tag">Tiempo real · Web · VR/AR</span><h3>Experiencias digitales y virtuales</h3><p>Experiencias interactivas a partir de obras y espacios digitalizados, tanto existentes como desaparecidos, para estudiarlos, divulgarlos y compartirlos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="flujo">
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">Flujo de trabajo</div>
+      <h2>Del objeto físico a la experiencia virtual</h2>
+    </div>
+    <div class="pipe cut">
+      <div><span class="mono gold">01</span><h3>Captura</h3><p>Fotogrametría y escaneo documentados.</p></div>
+      <div><span class="mono gold">02</span><h3>Procesado</h3><p>Reconstrucción de malla y textura.</p></div>
+      <div><span class="mono gold">03</span><h3>Optimización</h3><p>Niveles de detalle y técnicas de videojuegos.</p></div>
+      <div><span class="mono gold">04</span><h3>Validación</h3><p>Métricas objetivas y revisión experta.</p></div>
+      <div><span class="mono gold">05</span><h3>Experiencia</h3><p>Tiempo real, web y realidad virtual.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tight" id="chopt">
+  <div class="wrap">
+    <div class="head center">
+      <div class="label mono">La aplicación · En desarrollo</div>
+      <h2>CH<span class="gold">OPT</span>: la tesis convertida en herramienta</h2>
+      <p class="lead"><b class="gold">C</b>ultural <b class="gold">H</b>eritage <b class="gold">Opt</b>imization. La investigación no se queda en el papel: lo aprendido durante la tesis se va reuniendo en una aplicación que se ofrecerá al público cuando termine.</p>
+    </div>
+    <div class="grid3 grid2 lines">
+      <div class="card cut gc"><span class="tag a">Add-on de Blender</span><h3>CHOPT para Blender</h3><p>El flujo de trabajo de la tesis dentro de Blender, para recorrerlo completo desde una sola herramienta.</p></div>
+      <div class="card cut gc"><span class="tag a">Visor web</span><h3>CHOPT en el navegador</h3><p>El lugar donde ver los modelos 3D desde la web, sin instalar ningún programa.</p></div>
+    </div>
+    <div class="center" style="margin-top:32px">{% if site.visor_url and site.visor_url != '' %}<a class="btn cut" href="{{ site.visor_url }}">Abrir el visor ↗</a>{% else %}<a class="btn ghost cut" href="{{ '/visor/' | relative_url }}">Sobre el visor →</a>{% endif %}</div>
+  </div>
+</section>
+
+<section class="tight">
+  <div class="wrap narrow">
+    <div class="head center">
+      <div class="label mono">Últimos avances</div>
+      <h2>Bitácora reciente</h2>
+    </div>
+    <div class="list">
+      {% for p in site.posts limit:3 %}{% include post-row.html %}{% endfor %}
+      {% if site.posts.size == 0 %}<p class="empty mono">// Primera entrada en preparación</p>{% endif %}
+    </div>
+    <div class="center" style="margin-top:32px"><a class="btn ghost cut" href="{{ '/bitacora/' | relative_url }}">Todo el archivo →</a></div>
+  </div>
+</section>

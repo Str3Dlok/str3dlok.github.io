@@ -1,0 +1,18 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.title }} · {{ site.tagline }}
+
+> {{ site.description }}
+
+## Páginas
+- [Inicio]({{ '/' | absolute_url }})
+- [Trabajos]({{ '/trabajos/' | absolute_url }}): portfolio personal y laboral.
+- [Blog]({{ '/blog/' | absolute_url }})
+- [Sobre mí y contacto]({{ '/sobre-mi/' | absolute_url }})
+- [Enlaces]({{ '/enlaces/' | absolute_url }})
+
+## Mis otras webs
+{% for w in site.data.mundos %}- [{{ w[1].nombre }}]({{ w[1].url }}): {{ w[1].texto }}
+{% endfor %}

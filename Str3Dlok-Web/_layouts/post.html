@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<section class="post-page">
+  <div class="wrap">
+    <nav class="crumbs mono" aria-label="Ruta">
+      <a href="{{ '/' | relative_url }}">Inicio</a><span>/</span><a href="{{ '/blog/' | relative_url }}">Blog</a><span>/</span><em>{{ page.title }}</em>
+    </nav>
+
+    {% if page.image %}<figure class="post-hero cut gc"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1600" height="900" fetchpriority="high"></figure>{% endif %}
+
+    <article class="article">
+      <div class="post-head center">
+        <h1 class="post-title">{{ page.title }}</h1>
+        <div class="post-meta mono"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time><span>·</span><span>{{ page.author }}</span></div>
+        <span class="sep wide"></span>
+        <p class="resumen">{{ page.resumen | default: page.description }}</p>
+      </div>
+
+      <div class="post-body">{{ content }}</div>
+
+      {% if page.sketchfab %}
+      <div class="embed cut"><iframe title="Modelo 3D" src="https://sketchfab.com/models/{{ page.sketchfab }}/embed?ui_theme=dark" allow="autoplay; fullscreen; xr-spatial-tracking" loading="lazy"></iframe></div>
+      {% endif %}
+      {% if page.youtube %}<div class="center"><a class="btn ghost cut" href="{{ page.youtube }}" target="_blank" rel="noopener">▶ Ver vídeo en YouTube ↗</a></div>{% endif %}
+
+      <div class="post-tags center">
+        <span class="mono">Hashtags</span>
+        <div class="tags">{% for t in page.tags %}<a class="tag" href="{{ '/blog/' | relative_url }}?tag={{ t }}">#{{ t }}</a>{% endfor %}</div>
+      </div>
+    </article>
+
+    <nav class="pn" aria-label="Entradas">
+      {% if page.previous %}<a class="pn-prev cut" href="{{ page.previous.url | relative_url }}" data-key="prev"><span class="mono">← Anterior</span><b>{{ page.previous.title }}</b></a>{% else %}<span></span>{% endif %}
+      {% if page.next %}<a class="pn-next cut" href="{{ page.next.url | relative_url }}" data-key="next"><span class="mono">Siguiente →</span><b>{{ page.next.title }}</b></a>{% endif %}
+    </nav>
+  </div>
+</section>

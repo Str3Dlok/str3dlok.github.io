@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-theme="oscuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0b0d">
+<script>try{var t=localStorage.getItem('tema');if(t=='plano')t='neon';if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+{% seo %}
+<meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large, max-snippet:-1' }}">
+{% feed_meta %}
+<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="icon" type="image/png" href="{{ '/assets/img/logo-icon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<div class="bg-fx" aria-hidden="true"><div class="trama"></div><canvas class="fx-flow"></canvas><canvas class="fx-pix"></canvas></div>
+<nav class="red" aria-label="Mis webs"><div class="wrap">
+  <a href="{{ site.web_principal }}" data-mundo="personal"><i></i>Str3Dlok</a><a href="{{ site.web_zona_cero }}" data-mundo="zona-cero"><i></i>Zona Cero</a><a href="{{ '/' | relative_url }}" class="aqui" data-mundo="tesis"><i></i>Tesis</a><a href="{{ site.visor_url }}" data-mundo="chopt"><i></i>CHOPT</a>
+</div></nav>
+<header id="top">
+  <div class="wrap">
+    <a class="logo" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/img/logo-header.webp' | relative_url }}" alt="" width="34" height="34">
+      <span>TE<b>SIS</b></span>
+    </a>
+    <div class="head-right">
+      <nav>
+        <a href="{{ '/' | relative_url }}" data-nav="inicio" {% if page.nav == 'inicio' %}class="active"{% endif %}>Inicio</a>
+        <a href="{{ '/bitacora/' | relative_url }}" data-nav="bitacora" {% if page.nav == 'bitacora' or page.layout == 'post' %}class="active"{% endif %}>Bitácora</a>
+        {% if site.visor_url and site.visor_url != '' %}<a href="{{ site.visor_url }}" data-nav="visor">Visor ↗</a>{% else %}<a href="{{ '/visor/' | relative_url }}" data-nav="visor" {% if page.nav == 'visor' %}class="active"{% endif %}>Visor</a>{% endif %}
+        <a href="{{ '/contacto/' | relative_url }}" data-nav="contacto" {% if page.nav == 'contacto' %}class="active"{% endif %}>Contacto</a>
+      </nav>
+      <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema">
+        <span class="dot"></span><span class="theme-name mono">Oscuro</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+{{ content }}
+</main>
+
+<div class="ai-note"><p>Esta web y sus contenidos se han creado con el apoyo de herramientas de inteligencia artificial, bajo la dirección y revisión del autor.</p></div>
+
+<footer id="bottom">
+  <div class="wrap">
+    <span class="mono">© {{ 'now' | date: '%Y' }} Alejandro Baeza · Str3Dlok</span>
+    <span class="mono">Investigación doctoral · 2026 — 2030</span>
+  </div>
+</footer>
+
+<button class="scroll-btn cut" id="scroll-btn" type="button" aria-label="Ir abajo" hidden><span>↓</span></button>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% if page.script %}<script src="{{ page.script | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+</body>
+</html>

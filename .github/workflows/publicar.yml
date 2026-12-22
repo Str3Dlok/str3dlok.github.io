@@ -1,0 +1,55 @@
+# Construye cada carpeta como una web independiente y las publica juntas en https://str3dlok.github.io
+name: Publicar webs
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # La web personal va en la raíz. Tiene que ser la primera: limpia la carpeta de salida.
+      - name: Web personal
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./Str3Dlok-Web
+          destination: ./_site
+      - name: Tesis
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./Tesis-Web
+          destination: ./_site/Tesis-Web
+      - name: Zona Cero
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./Zona-Cero-Web
+          destination: ./_site/Zona-Cero-Web
+      - name: CHOPT y direcciones antiguas
+        run: |
+          sudo chown -R "$USER" _site
+          mkdir -p _site/CHOPT-Web
+          cp -r CHOPT-Web/. _site/CHOPT-Web/
+          rm -f _site/CHOPT-Web/README.md _site/CHOPT-Web/.nojekyll
+          python3 scripts/redirecciones.py _site
+      - name: Comprobar enlaces internos
+        run: python3 scripts/comprobar_enlaces.py _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,33 @@
+---
+layout: null
+sitemap: false
+---
+# Todos los buscadores y asistentes de IA pueden rastrear e indexar el sitio.
+User-agent: *
+Allow: /
+
+# Rastreadores de buscadores con IA (permitidos de forma explícita)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+Sitemap: https://str3dlok.github.io/Tesis-Web/sitemap.xml
+Sitemap: https://str3dlok.github.io/Zona-Cero-Web/sitemap.xml

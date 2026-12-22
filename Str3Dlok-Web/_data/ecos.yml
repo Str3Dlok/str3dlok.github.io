@@ -1,0 +1,26 @@
+# Entradas destacadas de mis otras webs que salen en el blog y en la portada, de la más nueva a la más antigua.
+# "ruta" se añade a la dirección de la web (_data/mundos.yml). Imagen: assets/img/ecos/<fecha>-<nombre final de la ruta>.webp
+- mundo: tesis
+  fecha: 2026-12-14 12:00:00 +0100
+  ruta: bitacora/2026/12/14/unreal-5-9-ia-en-el-motor/
+  titulo: "Unreal Engine 5.9: un videojuego completo con agentes de IA (y lo que todavía no entienden)"
+  texto: "Primeros días con Unreal Engine 5.9 y su asistente de IA integrado: un experimento para generar un flujo de videojuego completo con agentes, y las conclusiones sobre su potencial y sus límites."
+  tags: ["unreal", "ia", "agentes"]
+- mundo: tesis
+  fecha: 2026-10-22 12:00:00 +0100
+  ruta: bitacora/2026/10/22/optimizacion-para-videojuegos/
+  titulo: "Optimizar modelos 3D con técnicas de videojuegos: un caso real"
+  texto: "Cómo optimizamos 250 modelos que no estaban pensados para tiempo real: LOD, trim sheets, material instances y texturas ORM, con Blender y Unreal Engine."
+  tags: ["optimizacion", "videojuegos", "lod"]
+- mundo: tesis
+  fecha: 2026-07-25 12:00:00 +0100
+  ruta: bitacora/2026/07/25/por-que-blender/
+  titulo: "Por qué Blender: software libre, Python y flujos de trabajo a medida"
+  texto: "Qué es Blender, por qué llevo más de diez años especializándome en él y cómo su código abierto y Python permiten automatizar y estandarizar el flujo de trabajo."
+  tags: ["blender", "open-source", "python"]
+- mundo: tesis
+  fecha: 2026-02-10 12:00:00 +0100
+  ruta: bitacora/2026/02/10/camino-al-doctorado/
+  titulo: "El camino al doctorado: requisitos, papeles, costes y plazos"
+  texto: "Qué hace falta para empezar un doctorado en España: titulación, director de tesis, documentación, costes, plazos y duración, contado desde mi caso."
+  tags: ["doctorado", "predoc", "acceso"]
