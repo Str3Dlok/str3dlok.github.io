@@ -15,7 +15,7 @@ jobs:
   construir:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # La web personal va en la raíz. Tiene que ser la primera: limpia la carpeta de salida.
       - name: Web personal
         uses: actions/jekyll-build-pages@v1
