@@ -530,3 +530,9 @@ footer .pie{grid-template-columns:1.6fr 1fr 1fr}
 }
 @media (max-width:640px){.leer{font-size:.68rem;letter-spacing:.04em}.labor,.motivos{grid-template-columns:1fr}.puerta-dir{padding-left:14px;font-size:.78rem}}
 .puerta-dir span{white-space:nowrap;font-size:.74rem;letter-spacing:0}
+
+/* --- Cabecera conjunta: barra de webs + menú, fijas arriba. En móvil la barra se recoge al bajar --- */
+.cabecera{position:sticky;top:0;z-index:10}
+.cabecera header{position:relative;top:auto}
+[id]{scroll-margin-top:122px}
+@media (max-width:860px){.cabecera{top:-38px}}

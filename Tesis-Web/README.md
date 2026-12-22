@@ -13,7 +13,6 @@ Hay que actualizar `baseurl` y `author.url` en `_config.yml` y `url` en `_data/a
 ## Estructura
 - `index.html`: página de inicio.
 - `bitacora.html`: archivo de entradas con filtro por hashtag (se generan solos a partir de las entradas). Admite `?tag=nombre`.
-- `visor.html`: acceso al visor web mientras está en desarrollo.
 - `contacto.html`: perfil y redes.
 - `_posts/`: una entrada por archivo, con el nombre `AAAA-MM-DD-titulo.md`.
 - `_plantillas/entrada.md`: plantilla con todos los campos de una entrada (no se publica).

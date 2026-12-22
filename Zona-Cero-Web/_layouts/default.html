@@ -18,6 +18,7 @@
 <body>
 <a class="saltar mono" href="#contenido">Saltar al contenido</a>
 <div class="bg-fx" aria-hidden="true"><div class="trama"></div><canvas class="fx-flow"></canvas><canvas class="fx-pix"></canvas></div>
+<div class="cabecera">
 <nav class="red" aria-label="Mis webs"><div class="wrap">
   <a href="{{ site.web_principal }}" data-mundo="personal"><i></i>Str3Dlok</a><a href="{{ '/' | relative_url }}" class="aqui" data-mundo="zona-cero"><i></i>Zona Cero</a><a href="{{ site.web_tesis }}" data-mundo="tesis"><i></i>Tesis</a><a href="{{ site.web_chopt }}" data-mundo="chopt"><i></i>CHOPT</a>
 </div></nav>
@@ -32,6 +33,7 @@
     <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema"><span class="dot"></span><span class="theme-name mono">Oscuro</span></button>
   </div>
 </header>
+</div>
 
 <main id="contenido">
 {{ content }}

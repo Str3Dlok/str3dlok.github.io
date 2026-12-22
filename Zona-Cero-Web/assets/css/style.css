@@ -451,3 +451,9 @@ footer .copy .mono{font-size:.68rem}
 .red [data-mundo="tesis"]{--punto:#c9a44c}.red [data-mundo="zona-cero"]{--punto:#e2ec55}.red [data-mundo="chopt"]{--punto:#ff8a66}
 [data-theme="claro"] .red a{--punto:#3d4f7d}[data-theme="claro"] .red [data-mundo="tesis"]{--punto:#8a6414}[data-theme="claro"] .red [data-mundo="zona-cero"]{--punto:#5f6600}[data-theme="claro"] .red [data-mundo="chopt"]{--punto:#b8320f}
 @media (max-width:640px){.red .wrap{padding:0 8px;gap:0}.red a{padding:10px 9px}}
+
+/* --- Cabecera conjunta: barra de webs + menú, fijas arriba. En móvil la barra se recoge al bajar --- */
+.cabecera{position:sticky;top:0;z-index:10}
+.cabecera header{position:relative;top:auto}
+[id]{scroll-margin-top:122px}
+@media (max-width:860px){.cabecera{top:-38px}}

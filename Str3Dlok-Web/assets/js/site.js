@@ -214,7 +214,8 @@
     var dest = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
     if (!dest) return;
     e.preventDefault();
-    irA(dest.getBoundingClientRect().top + scrollY - 76, dest);
+    var cab = document.querySelector('.cabecera');
+    irA(dest.getBoundingClientRect().top + scrollY - (cab.offsetHeight + (parseFloat(getComputedStyle(cab).top) || 0)) - 8, dest);
   });
 
   /* ================= Aparición de bloques al hacer scroll ================= */

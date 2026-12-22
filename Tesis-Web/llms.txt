@@ -22,7 +22,7 @@ Definir un flujo de trabajo validable y replicable para digitalizar patrimonio c
 ## Páginas
 - [Inicio]({{ '/' | absolute_url }}): objetivo, líneas de investigación y flujo de trabajo.
 - [Bitácora]({{ '/bitacora/' | absolute_url }}): diario de avances de la investigación.
-- [Visor]({% if site.visor_url and site.visor_url != '' %}{{ site.visor_url }}{% else %}{{ '/visor/' | absolute_url }}{% endif %}): visor web de CHOPT (en desarrollo).
+- [Visor]({{ site.visor_url }}): visor web de CHOPT (en desarrollo).
 - [Contacto]({{ '/contacto/' | absolute_url }}): perfil y redes del autor.
 
 ## Entradas de la bitácora

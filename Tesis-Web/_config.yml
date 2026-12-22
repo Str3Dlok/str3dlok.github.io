@@ -17,7 +17,7 @@ timezone: Europe/Madrid
 # Mis otras webs (barra superior y pie)
 web_principal: "https://str3dlok.github.io/"
 web_zona_cero: "https://str3dlok.github.io/Zona-Cero-Web/"
-# Visor web de CHOPT. Vacío = el menú lleva a la página /visor/ ("en desarrollo").
+# Visor web de CHOPT (botón de la portada y barra superior)
 visor_url: "https://str3dlok.github.io/CHOPT-Web/"
 
 # SEO: imagen por defecto para redes, logo y perfil (datos estructurados JSON-LD de jekyll-seo-tag)

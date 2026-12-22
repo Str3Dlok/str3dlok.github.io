@@ -16,6 +16,7 @@
 </head>
 <body>
 <div class="bg-fx" aria-hidden="true"><div class="trama"></div><canvas class="fx-flow"></canvas><canvas class="fx-pix"></canvas></div>
+<div class="cabecera">
 <nav class="red" aria-label="Mis webs"><div class="wrap">
   <a href="{{ site.web_principal }}" data-mundo="personal"><i></i>Str3Dlok</a><a href="{{ site.web_zona_cero }}" data-mundo="zona-cero"><i></i>Zona Cero</a><a href="{{ '/' | relative_url }}" class="aqui" data-mundo="tesis"><i></i>Tesis</a><a href="{{ site.visor_url }}" data-mundo="chopt"><i></i>CHOPT</a>
 </div></nav>
@@ -29,7 +30,6 @@
       <nav>
         <a href="{{ '/' | relative_url }}" data-nav="inicio" {% if page.nav == 'inicio' %}class="active"{% endif %}>Inicio</a>
         <a href="{{ '/bitacora/' | relative_url }}" data-nav="bitacora" {% if page.nav == 'bitacora' or page.layout == 'post' %}class="active"{% endif %}>Bitácora</a>
-        {% if site.visor_url and site.visor_url != '' %}<a href="{{ site.visor_url }}" data-nav="visor">Visor ↗</a>{% else %}<a href="{{ '/visor/' | relative_url }}" data-nav="visor" {% if page.nav == 'visor' %}class="active"{% endif %}>Visor</a>{% endif %}
         <a href="{{ '/contacto/' | relative_url }}" data-nav="contacto" {% if page.nav == 'contacto' %}class="active"{% endif %}>Contacto</a>
       </nav>
       <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema">
@@ -38,6 +38,7 @@
     </div>
   </div>
 </header>
+</div>
 
 <main id="contenido">
 {{ content }}

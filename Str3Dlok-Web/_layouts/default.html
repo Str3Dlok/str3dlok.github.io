@@ -16,6 +16,7 @@
 <body>
 <a class="saltar mono" href="#contenido">Saltar al contenido</a>
 <div class="bg-fx" aria-hidden="true"><div class="trama"></div><canvas class="fx-flow"></canvas><canvas class="fx-pix"></canvas></div>
+<div class="cabecera">
 <nav class="red" aria-label="Mis webs"><div class="wrap">
   <a href="{{ '/' | relative_url }}" class="aqui"><i></i>Str3Dlok</a>
   {% for w in site.data.mundos %}<a href="{{ w[1].url }}" data-mundo="{{ w[0] }}"><i></i>{{ w[1].nombre }}</a>{% endfor %}
@@ -33,6 +34,7 @@
     <button class="theme-btn cut" id="theme-btn" type="button" aria-label="Cambiar tema" title="Cambiar tema"><span class="dot"></span><span class="theme-name mono">Oscuro</span></button>
   </div>
 </header>
+</div>
 
 <main id="contenido">
 {{ content }}
