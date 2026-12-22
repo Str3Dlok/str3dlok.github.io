@@ -15,7 +15,7 @@ jobs:
   construir:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # La web personal va en la raíz. Tiene que ser la primera: limpia la carpeta de salida.
       - name: Web personal
         uses: actions/jekyll-build-pages@v1
@@ -41,7 +41,7 @@ jobs:
           python3 scripts/redirecciones.py _site
       - name: Comprobar enlaces internos
         run: python3 scripts/comprobar_enlaces.py _site
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./_site
   publicar:
@@ -52,4 +52,4 @@ jobs:
       url: ${{ steps.pages.outputs.page_url }}
     steps:
       - id: pages
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
